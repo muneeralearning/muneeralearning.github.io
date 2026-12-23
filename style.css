@@ -39,6 +39,7 @@ nav a:hover { color: var(--blue); }
 .about h1 { font-size: 28px; }
 .about h2 { font-size: 21px; margin-top: 28px; }
 .about p { margin-top: 14px; }
+.about a { color: var(--blue); font-weight: 700; }
 .about .lead { font-size: 20px; line-height: 1.45; color: var(--navy); }
 
 /* Phones */

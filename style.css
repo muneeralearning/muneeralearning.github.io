@@ -7,7 +7,6 @@
 :root { --blue: #2563c9; --navy: #1b2e57; --sky: #5aa6f5; --pale: #f3f8ff; --tint: #dcebfd; }
 
 * { box-sizing: border-box; margin: 0; }
-html { scroll-behavior: smooth; }
 body { max-width: 1280px; margin: 0 auto; background: #fff; color: #22304d; font: 18px/1.55 "Source Sans", sans-serif; }
 h1, h2, .logo { font-family: Merriweather, serif; font-weight: 900; line-height: 1.25; color: var(--navy); text-wrap: balance; }
 a { color: var(--blue); font-weight: 700; }
@@ -50,7 +49,7 @@ nav a:hover { color: var(--blue); }
 
 /* Phones */
 @media (max-width: 799px) {
-  nav [aria-current], .buttons, .letters, .cover, .details { display: none; }
+  nav [aria-current], .letters, .cover, .details { display: none; }
 }
 
 /* Computers and tablets */
@@ -63,11 +62,7 @@ nav a:hover { color: var(--blue); }
 
   .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; padding: 48px 5% 72px; }
   .hero h1 { font-size: clamp(36px, 4vw, 50px); }
-  .hero p { font-size: 21px; margin: 18px 0 28px; }
-  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
-  .buttons a { padding: 11px 26px; border: 2px solid var(--blue); border-radius: 99px; text-decoration: none; }
-  .buttons a:first-child, .buttons a:hover { background: var(--blue); color: #fff; }
-  .buttons a:first-child:hover { background: var(--navy); border-color: var(--navy); }
+  .hero p { font-size: 21px; margin-top: 18px; }
 
   .letters { padding: 20px 30px; border-radius: 28px; background: var(--pale); color: var(--blue); font: clamp(48px, 5.5vw, 70px)/1.75 Naskh, serif; }
   .letters p { display: flex; justify-content: space-around; min-height: 1.75em; margin: 0; border-bottom: 2px solid var(--sky); font-size: inherit; }
